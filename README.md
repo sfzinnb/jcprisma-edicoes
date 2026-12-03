@@ -31,7 +31,7 @@ python -m http.server 8765
   - Gospel — Prisma Music
   - Gospel — JC Edições
   - Secular — Prisma + JC Edições
-  - Corinho de Fogo
+  - Pentecostal
 - **Solicitar autorização**: botões em toda a página abrem um modal; o formulário monta uma mensagem pronta e abre o WhatsApp (`https://wa.me/552131916268`).
 - Layout responsivo (desktop, tablet e celular), menu mobile, FAQ em accordion, botão flutuante do WhatsApp e animações de entrada.
 - Metadados Open Graph/Twitter Card e dados estruturados `Organization`.
