@@ -1,4 +1,4 @@
-/* JCPrisma Edições - interações (cópia independente) */
+﻿/* JCPrisma Edições - interações (cópia independente) */
 (function () {
   "use strict";
 
@@ -93,6 +93,333 @@
      - Sem credenciais no front-end (apenas URL pública do endpoint / destinatário).
      - Sem endpoint configurado: não envia automaticamente; oferece resumo + mailto manual.
      ========================= */
+  /* =========================
+     Catálogo / busca de repertório
+     - Filtra por nome da música ou autor
+     - Preenche o formulário de autorização com obra/compositor/repertório
+     ========================= */
+  function clearError(id){
+    var err = byId("err-" + id);
+    if (err) err.textContent = "";
+    var field = byId(id);
+    if (field){
+      field.removeAttribute("aria-invalid");
+      var wrap = field.closest ? field.closest(".field") : null;
+      if (wrap) wrap.classList.remove("has-error");
+    }
+  }
+
+  (function initRepFinder(){
+    var input = byId("rep-search");
+    var clearBtn = byId("rep-clear");
+    var chips = Array.prototype.slice.call(document.querySelectorAll(".rep-chip[data-rep-filter], .rep-filter[data-rep-filter]"));
+    var listEl = byId("rep-results");
+    var countEl = byId("rep-count");
+    var emptyEl = byId("rep-empty");
+    var statusEl = byId("rep-status");
+    var bodyEl = byId("rep-results-body");
+    if (!input || !listEl) return;
+
+    var activeFilter = "all";
+    var RENDER_DELAY = 120;
+    var PAGE_SIZE = 25;
+    var currentPage = 1;
+    var dataNorm = [];
+
+    function norm(s){
+      return String(s || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+    function mapRepertorio(playlist){
+      var p = String(playlist || "");
+      var n = norm(p);
+      if (n.indexOf("outras obras") >= 0 || n.indexOf("outras") >= 0 && n.indexOf("obra") >= 0) return "Outras Obras";
+      if (n.indexOf("pentecostal") >= 0) return "Pentecostal";
+      if (n.indexOf("secular") >= 0) return "Secular - Prisma + JC Edições";
+      if (n.indexOf("jc edic") >= 0 && n.indexOf("gospel") >= 0) return "Gospel - JC Edições";
+      if (n.indexOf("prisma music") >= 0 && n.indexOf("gospel") >= 0) return "Gospel - Prisma Music";
+      if (n.indexOf("gospel") >= 0) return "Gospel - Prisma Music";
+      return "Não sei / outro";
+    }
+    function playlistClass(playlist){
+      var n = norm(String(playlist || ""));
+      if (n.indexOf("outras obras") >= 0 || (n.indexOf("outras") >= 0 && n.indexOf("obra") >= 0)) return "outras";
+      if (n.indexOf("pentecostal") >= 0) return "pentecostal";
+      if (n.indexOf("secular") >= 0) return "secular";
+      if (n.indexOf("jc edic") >= 0 && n.indexOf("gospel") >= 0) return "gospel-jc";
+      if (n.indexOf("prisma") >= 0 && n.indexOf("gospel") >= 0) return "gospel-prisma";
+      if (n.indexOf("gospel") >= 0) return "gospel-prisma";
+      return "";
+    }
+    function esc(s){
+      return String(s || "").replace(/[&<>"']/g, function(c){
+        return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+      });
+    }
+
+    function normalizeItems(items){
+      return (items || []).map(function(it){
+        var title = String(it.title || it.t || "");
+        var author = String(it.author || it.artist || it.a || "");
+        var playlist = String(it.playlist || it.c || it.p || "");
+        return {
+          title: title,
+          author: author,
+          playlist: playlist,
+          album: String(it.album || it.al || ""),
+          repValue: mapRepertorio(playlist),
+          pClass: playlistClass(playlist),
+          _hay: norm(title + " " + author)
+        };
+      }).filter(function(it){ return it.title; });
+    }
+
+    function setData(items){
+      dataNorm = normalizeItems(items);
+      render();
+    }
+
+    function getFiltered(){
+      var q = norm(input.value);
+      var tokens = q ? q.split(" ").filter(Boolean) : [];
+      var out = [];
+      for (var i = 0; i < dataNorm.length; i++){
+        var it = dataNorm[i];
+        if (activeFilter !== "all" && it.repValue !== activeFilter) continue;
+        if (tokens.length){
+          var ok = true;
+          for (var t = 0; t < tokens.length; t++){
+            if (it._hay.indexOf(tokens[t]) === -1){ ok = false; break; }
+          }
+          if (!ok) continue;
+        }
+        out.push(it);
+      }
+      return out;
+    }
+
+    function render(){
+      var items = getFiltered();
+      var total = items.length;
+      var q = norm(input.value);
+      var totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+      var start = (currentPage - 1) * PAGE_SIZE;
+      var end = Math.min(start + PAGE_SIZE, total);
+      var showing = items.slice(start, end);
+
+      if (countEl) {
+        countEl.textContent = String(total);
+        var countWrap = countEl.parentElement;
+        if (countWrap) {
+          var label = countWrap.querySelector('.rep-finder-count-label');
+          if (label) label.textContent = (total === 1 ? 'música' : 'músicas') + (q ? ' encontrada' + (total === 1 ? '' : 's') : ' no catálogo');
+        }
+      }
+
+      var target = bodyEl || listEl;
+      if (!total){
+        target.innerHTML = '';
+        if (emptyEl) emptyEl.hidden = false;
+        if (statusEl) statusEl.textContent = q ? 'Nenhuma música encontrada para a busca.' : '';
+        renderPagination(0, 0, 0);
+        return;
+      }
+      if (emptyEl) emptyEl.hidden = true;
+
+      var html = '';
+      for (var i = 0; i < showing.length; i++){
+        var it = showing[i];
+        var author = it.author || 'Autor não informado';
+        html += '<div class="rep-row" data-title="' + esc(it.title) + '" data-author="' + esc(it.author) + '" data-rep="' + esc(it.repValue) + '">'
+          + '<div class="rep-song" title="' + esc(it.title) + '">' + esc(it.title) + '</div>'
+          + '<div class="rep-author" title="' + esc(author) + '">' + esc(author) + '</div>'
+          + '<span class="rep-cat" data-cat="' + esc(it.repValue) + '">' + esc(it.repValue) + '</span>'
+          + '<div class="rep-action">'
+          +   '<button type="button" class="rep-pick" data-rep-action="request" aria-label="Pedir autorização de ' + esc(it.title) + '">'
+          +     '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>'
+          +     'Pedir autorização'
+          +   '</button>'
+          + '</div>'
+          + '</div>';
+      }
+      target.innerHTML = html;
+      renderPagination(total, currentPage, totalPages);
+      if (statusEl) statusEl.textContent = total + ' ' + (total === 1 ? 'música encontrada.' : 'músicas encontradas.') + (totalPages > 1 ? ' Página ' + currentPage + ' de ' + totalPages + '.' : '');
+    }
+
+    function renderPagination(total, page, totalPages){
+      var pager = byId("rep-pagination");
+      if (!pager) return;
+      if (!total || totalPages <= 1){
+        pager.innerHTML = '';
+        pager.hidden = true;
+        return;
+      }
+      pager.hidden = false;
+      var start = (page - 1) * PAGE_SIZE + 1;
+      var end = Math.min(page * PAGE_SIZE, total);
+      var html = '<div class="rep-page-info">Mostrando ' + start + '–' + end + ' de ' + total + '</div>';
+      html += '<div class="rep-page-controls">';
+      html += '<button type="button" class="rep-page-btn" data-page="prev"' + (page <= 1 ? ' disabled' : '') + ' aria-label="Página anterior">Anterior</button>';
+      var windowSize = 5;
+      var startP = Math.max(1, page - Math.floor(windowSize/2));
+      var endP = Math.min(totalPages, startP + windowSize - 1);
+      if (endP - startP < windowSize - 1) startP = Math.max(1, endP - windowSize + 1);
+      if (startP > 1){
+        html += pageBtn(1, page);
+        if (startP > 2) html += '<span class="rep-page-ellipsis">…</span>';
+      }
+      for (var p = startP; p <= endP; p++) html += pageBtn(p, page);
+      if (endP < totalPages){
+        if (endP < totalPages - 1) html += '<span class="rep-page-ellipsis">…</span>';
+        html += pageBtn(totalPages, page);
+      }
+      html += '<button type="button" class="rep-page-btn" data-page="next"' + (page >= totalPages ? ' disabled' : '') + ' aria-label="Próxima página">Próxima</button>';
+      html += '</div>';
+      pager.innerHTML = html;
+    }
+    function pageBtn(n, current){
+      var active = n === current;
+      return '<button type="button" class="rep-page-num' + (active ? ' is-active' : '') + '" data-page="' + n + '" aria-label="Página ' + n + '"' + (active ? ' aria-current="page"' : '') + '>' + n + '</button>';
+    }
+
+    var timer = null;
+    function scheduleRender(){
+      if (timer) window.clearTimeout(timer);
+      timer = window.setTimeout(function(){ currentPage = 1; render(); }, RENDER_DELAY);
+    }
+
+    input.addEventListener("input", scheduleRender);
+    input.addEventListener("keydown", function(e){
+      if (e.key === "Escape"){ input.value = ""; currentPage = 1; render(); }
+    });
+
+    if (clearBtn){
+      clearBtn.addEventListener("click", function(){
+        input.value = "";
+        currentPage = 1;
+        input.focus();
+        render();
+      });
+    }
+
+    chips.forEach(function(chip){
+      chip.addEventListener("click", function(){
+        var f = chip.getAttribute("data-rep-filter") || "all";
+        activeFilter = f;
+        currentPage = 1;
+        chips.forEach(function(c){
+          var on = (c.getAttribute("data-rep-filter") || "all") === activeFilter;
+          c.classList.toggle("is-active", on);
+          c.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        render();
+      });
+    });
+
+    var pagerEl = byId("rep-pagination");
+    if (pagerEl){
+      pagerEl.addEventListener("click", function(e){
+        var btn = e.target && e.target.closest ? e.target.closest("[data-page]") : null;
+        if (!btn || btn.disabled) return;
+        var val = btn.getAttribute("data-page");
+        var total = getFiltered().length;
+        var totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        if (val === "prev") currentPage = Math.max(1, currentPage - 1);
+        else if (val === "next") currentPage = Math.min(totalPages, currentPage + 1);
+        else currentPage = parseInt(val, 10) || 1;
+        render();
+        var box = byId("rep-results");
+        if (box && box.scrollIntoView) box.scrollIntoView({block:"start", behavior:"smooth"});
+      });
+    }
+
+    function flashField(el){
+      if (!el) return;
+      el.classList.add("field-prefilled");
+      window.setTimeout(function(){ el.classList.remove("field-prefilled"); }, 1400);
+    }
+
+    function prefillAndGo(title, author, repValue){
+      var musica = byId("a-musica");
+      var autores = byId("a-autores");
+      var rep = byId("a-repertorio");
+      if (musica){ musica.value = title || ""; clearError("a-musica"); flashField(musica); }
+      if (autores){ autores.value = author || ""; clearError("a-autores"); flashField(autores); }
+      if (rep && repValue){
+        var found = false;
+        for (var i = 0; i < rep.options.length; i++){
+          if (rep.options[i].value === repValue){ rep.value = repValue; found = true; break; }
+        }
+        if (!found){
+          // tenta casar por inclusão
+          for (var j = 0; j < rep.options.length; j++){
+            var v = rep.options[j].value;
+            if (v && repValue && (v.indexOf(repValue) >= 0 || repValue.indexOf(v) >= 0)){ rep.value = v; found = true; break; }
+          }
+        }
+        if (found) { clearError("a-repertorio"); flashField(rep); }
+      }
+
+      // feedback contextual no form
+      var ff = byId("auth-feedback");
+      var ft = byId("auth-feedback-title");
+      var fx = byId("auth-feedback-text");
+      var fk = byId("auth-feedback-kicker");
+      if (ff && ft && fx){
+        if (fk) fk.textContent = "Música selecionada";
+        ft.textContent = "Obra pré-preenchida";
+        fx.textContent = 'A música "' + (title || '') + '" foi selecionada. Confira os dados, complete o restante e envie a solicitação.';
+        ff.className = "auth-feedback is-info";
+        ff.hidden = false;
+      }
+
+      var target = byId("autorizacao") || byId("auth-form");
+      if (target && typeof target.scrollIntoView === "function"){
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      }
+      window.setTimeout(function(){
+        var focusEl = byId("a-nome") || musica;
+        if (focusEl && typeof focusEl.focus === "function") {
+          try { focusEl.focus({ preventScroll: true }); } catch(_) { focusEl.focus(); }
+        }
+      }, 350);
+    }
+
+    listEl.addEventListener("click", function(e){
+      var btn = e.target && e.target.closest ? e.target.closest('[data-rep-action="request"]') : null;
+      if (!btn) return;
+      var row = btn.closest(".rep-row") || btn.closest(".rep-item");
+      if (!row) return;
+      var title = row.getAttribute("data-title") || "";
+      var author = row.getAttribute("data-author") || "";
+      var repValue = row.getAttribute("data-rep") || "";
+      prefillAndGo(title, author, repValue);
+    });
+
+    // expõe para eventual uso (debug/links)
+    window.prefillAutorizacao = prefillAndGo;
+
+    // Fonte principal: JSON gerado; fallback: window.REPERTORIO (legado/offline)
+    fetch("assets/data/repertorio-flat.json", { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("http_" + r.status); return r.json(); })
+      .then(function(payload){
+        var items = Array.isArray(payload) ? payload : (payload && Array.isArray(payload.tracks) ? payload.tracks : []);
+        if (!items.length) throw new Error("empty");
+        setData(items);
+      })
+      .catch(function(){
+        var legacy = Array.isArray(window.REPERTORIO) ? window.REPERTORIO : [];
+        setData(legacy);
+      });
+  })();
   var form = byId("auth-form");
   var feedback = byId("auth-feedback");
   var feedbackTitle = byId("auth-feedback-title");
@@ -138,6 +465,7 @@
     var perfil = val("a-perfil");
     var musica = val("a-musica");
     var uso = val("a-uso");
+    var medley = val("a-medley");
     var finalidade = val("a-finalidade");
     var aceite = byId("a-aceite");
 
@@ -147,6 +475,7 @@
     if (!perfil) { setErr("a-perfil", "Selecione como você se identifica."); ok = false; }
     if (!musica) { setErr("a-musica", "Informe o nome da música/obra."); ok = false; }
     if (!uso) { setErr("a-uso", "Selecione o tipo de uso."); ok = false; }
+    if (!medley) { setErr("a-medley", "Informe se a música será usada em medley."); ok = false; }
     if (!finalidade) { setErr("a-finalidade", "Descreva brevemente o uso pretendido."); ok = false; }
     else if (finalidade.length < 15) { setErr("a-finalidade", "Inclua um pouco mais de contexto (mínimo de 15 caracteres)."); ok = false; }
     if (aceite && !aceite.checked) { setErr("a-aceite", "É necessário confirmar esta declaração para continuar."); ok = false; }
@@ -168,8 +497,7 @@
       ["Compositor(es)", val("a-autores") || val("a-autor") || "Não informado"],
       ["Repertório", val("a-repertorio") || "Não informado"],
       ["Tipo de uso", val("a-uso")],
-      ["Previsão / data", val("a-prazo") || "Não informado"],
-      ["Link de referência", val("a-link") || "Não informado"],
+      ["Vai usar em medley?", val("a-medley") || "Não informado"],
       ["Descrição do uso", val("a-finalidade")],
       ["Mensagem adicional", val("a-mensagem") || "Não informado"]
     ];
@@ -192,7 +520,7 @@
   }
 
   function buildMailto() {
-    var to = (form && form.getAttribute("data-email-to")) || "sfzinnn@gmail.com";
+    var to = (form && form.getAttribute("data-email-to")) || "luciana@jcedicoes.com.br";
     var subject = "Solicitação de autorização de uso - " + (val("a-musica") || "Obra");
     var lines = [
       "Solicitação de autorização de uso (site JCPrisma Edições)",
@@ -210,8 +538,7 @@
       "",
       "USO PRETENDIDO",
       "Tipo de uso: " + val("a-uso"),
-      "Previsão/data: " + (val("a-prazo") || "Não informado"),
-      "Link de referência: " + (val("a-link") || "Não informado"),
+      "Vai usar em medley?: " + (val("a-medley") || "Não informado"),
       "Descrição: " + val("a-finalidade"),
       "Mensagem adicional: " + (val("a-mensagem") || "Não informado"),
       "",
@@ -307,11 +634,10 @@
       telefone: val("a-telefone"),
       perfil: val("a-perfil"),
       musica: val("a-musica"),
-      compositores: val("a-compositores"),
+      compositores: val("a-autores") || val("a-compositor") || val("a-compositores"),
       repertorio: val("a-repertorio"),
       uso: val("a-uso"),
-      prazo: val("a-prazo"),
-      link: val("a-link"),
+      medley: val("a-medley"),
       finalidade: val("a-finalidade"),
       mensagem: val("a-mensagem"),
       origem: window.location.href,
