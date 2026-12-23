@@ -1,0 +1,68 @@
+{
+  "name": "JCPrisma Edições - Repertórios",
+  "generated_at": "2026-12-22T18:49:33",
+  "total_playlists": 5,
+  "total_tracks": 331,
+  "playlists": [
+    {
+      "id": "gospel-prisma-music",
+      "name": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
+      "display_name": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
+      "category": "Gospel - Prisma Music",
+      "playlist_id": "4lstgAYHdf3f5RZ36xvKCX",
+      "playlist_url": "",
+      "owner": "JC EDIÇÕES E PRISMA MUSIC",
+      "total": 87,
+      "source": "spotify-embed-nextdata",
+      "file": "gospel-prisma-music.json"
+    },
+    {
+      "id": "6btuuL3uOz1pKhgUEikWim",
+      "name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
+      "display_name": "Gospel - JC Edições",
+      "category": "Gospel - JC Edições",
+      "playlist_id": "40xnTrvUYh7ebqsOl04RjU",
+      "playlist_url": "https://open.spotify.com/playlist/40xnTrvUYh7ebqsOl04RjU",
+      "owner": "JC EDIÇÕES E PRISMA MUSIC",
+      "total": 63,
+      "source": "",
+      "file": "gospel-jc-edicoes.json"
+    },
+    {
+      "id": "secular-prisma-jc-edicoes",
+      "name": "REPERTÓRIO SECULAR - PRISMA MUSIC/JC EDIÇÕES",
+      "display_name": "Secular - Prisma + JC Edições",
+      "category": "Secular - Prisma + JC Edições",
+      "playlist_id": "3IBpGjIrqf34eOsLX5nfR0",
+      "playlist_url": "https://open.spotify.com/playlist/3IBpGjIrqf34eOsLX5nfR0",
+      "owner": "JC EDIÇÕES E PRISMA MUSIC",
+      "total": 31,
+      "source": "spotify-embed-nextdata",
+      "file": "secular-prisma-jc-edicoes.json"
+    },
+    {
+      "id": "4LWNtiW9J1SY5GlQawQdP7",
+      "name": "4) REPERTÓRIO - PENTECOSTAL",
+      "display_name": "Pentecostal",
+      "category": "Pentecostal",
+      "playlist_id": "4RtlxGuSWxoOXC7xhdnTmn",
+      "playlist_url": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
+      "owner": "JC EDIÇÕES E PRISMA MUSIC",
+      "total": 29,
+      "source": "spotify-web-player (29 tracks, all with URL/URI)",
+      "file": "pentecostal.json"
+    },
+    {
+      "id": "outras-obras",
+      "name": "OUTRAS OBRAS (PLANILHA)",
+      "display_name": "Outras Obras",
+      "category": "Outras Obras",
+      "playlist_id": "",
+      "playlist_url": "",
+      "owner": "JC EDIÇÕES E PRISMA MUSIC",
+      "total": 121,
+      "source": "planilhas-autorizacoes-2025-2026",
+      "file": "outras-obras.json"
+    }
+  ]
+}
