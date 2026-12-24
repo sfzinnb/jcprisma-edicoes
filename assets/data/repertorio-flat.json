@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-22T18:49:33",
-  "total": 331,
+  "total": 322,
   "tracks": [
     {
       "title": "Sobre As Águas",
@@ -465,18 +465,6 @@
       "duration": "4:05",
       "spotifyUrl": "https://open.spotify.com/track/53GNiC8bXK3nPgG2n2VO65",
       "uri": "spotify:track:53GNiC8bXK3nPgG2n2VO65",
-      "playlist": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
-      "playlistSlug": "gospel-prisma-music",
-      "playlistUrl": "",
-      "category": "Gospel - Prisma Music"
-    },
-    {
-      "title": "Paulo e Silas",
-      "artist": "Marcos e Matteus",
-      "album": null,
-      "duration": "4:24",
-      "spotifyUrl": "https://open.spotify.com/track/4bfg7QJP9jMllG44c4UtYt",
-      "uri": "spotify:track:4bfg7QJP9jMllG44c4UtYt",
       "playlist": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
       "playlistSlug": "gospel-prisma-music",
       "playlistUrl": "",
@@ -1083,18 +1071,6 @@
       "category": "Gospel - JC Edições"
     },
     {
-      "title": "João Viu / Além do Rio Azul - Ao Vivo",
-      "artist": "Julia Vitória",
-      "album": "João Viu / Além do Rio Azul (Ao Vivo)",
-      "duration": "4:39",
-      "spotifyUrl": "https://open.spotify.com/track/2w6BUVGMztDT0vGdRFzhkD",
-      "uri": "spotify:track:2w6BUVGMztDT0vGdRFzhkD",
-      "playlist": "REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlistSlug": "gospel-jc-edicoes",
-      "playlistUrl": "https://open.spotify.com/playlist/40xnTrvUYh7ebqsOl04RjU",
-      "category": "Gospel - JC Edições"
-    },
-    {
       "title": "Minha Bênção",
       "artist": "Cassiane",
       "album": "Recompensa",
@@ -1599,18 +1575,6 @@
       "category": "Gospel - JC Edições"
     },
     {
-      "title": "Deus Vivo",
-      "artist": "Andrea Fontes",
-      "album": "Do Outro Lado",
-      "duration": "3:44",
-      "spotifyUrl": "https://open.spotify.com/track/43JevYD8VCc6GsdQAhoZOw",
-      "uri": "spotify:track:43JevYD8VCc6GsdQAhoZOw",
-      "playlist": "REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlistSlug": "gospel-jc-edicoes",
-      "playlistUrl": "https://open.spotify.com/playlist/40xnTrvUYh7ebqsOl04RjU",
-      "category": "Gospel - JC Edições"
-    },
-    {
       "title": "Carvalhos de Justiça",
       "artist": "Josué Rodrigues",
       "album": "Boas Palavras",
@@ -1755,30 +1719,6 @@
       "category": "Gospel - JC Edições"
     },
     {
-      "title": "Deus de Promessas - Ao Vivo",
-      "artist": "Davi Sacer, Simone Mendes",
-      "album": "Deus de Promessas (Ao Vivo)",
-      "duration": "5:39",
-      "spotifyUrl": "https://open.spotify.com/track/4HKLVCgmv0R8R7PbHgS6hP",
-      "uri": "spotify:track:4HKLVCgmv0R8R7PbHgS6hP",
-      "playlist": "REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlistSlug": "gospel-jc-edicoes",
-      "playlistUrl": "https://open.spotify.com/playlist/40xnTrvUYh7ebqsOl04RjU",
-      "category": "Gospel - JC Edições"
-    },
-    {
-      "title": "Toque no Altar",
-      "artist": "Toque no Altar, Trazendo a Arca",
-      "album": "10 Anos (Edição Comemorativa)",
-      "duration": "4:23",
-      "spotifyUrl": "https://open.spotify.com/track/6SbH1V2ZWs8Oqe1erl3LYw",
-      "uri": "spotify:track:6SbH1V2ZWs8Oqe1erl3LYw",
-      "playlist": "REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlistSlug": "gospel-jc-edicoes",
-      "playlistUrl": "https://open.spotify.com/playlist/40xnTrvUYh7ebqsOl04RjU",
-      "category": "Gospel - JC Edições"
-    },
-    {
       "title": "Alfa e Ômega - Ao Vivo",
       "artist": "Livingsthon Farias / Claudinei de Araujo Fernandes",
       "album": "Memórias 2 (Ao Vivo)",
@@ -1833,18 +1773,6 @@
       "duration": "3:10",
       "spotifyUrl": "https://open.spotify.com/track/3OwCoUXfHDdrMrR4fRMeGr",
       "uri": "spotify:track:3OwCoUXfHDdrMrR4fRMeGr",
-      "playlist": "REPERTÓRIO PENTECOSTAL",
-      "playlistSlug": "pentecostal",
-      "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
-      "category": "Pentecostal"
-    },
-    {
-      "title": "Joquebede",
-      "artist": "Esdras Medeiros da Silva",
-      "album": "Joquebede",
-      "duration": "3:32",
-      "spotifyUrl": "https://open.spotify.com/track/1AEobOOZMvGHJl96GMy3gj",
-      "uri": "spotify:track:1AEobOOZMvGHJl96GMy3gj",
       "playlist": "REPERTÓRIO PENTECOSTAL",
       "playlistSlug": "pentecostal",
       "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
@@ -1917,30 +1845,6 @@
       "duration": "6:18",
       "spotifyUrl": "https://open.spotify.com/track/1qPEHIJ7NKueEMks7fl69P",
       "uri": "spotify:track:1qPEHIJ7NKueEMks7fl69P",
-      "playlist": "REPERTÓRIO PENTECOSTAL",
-      "playlistSlug": "pentecostal",
-      "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
-      "category": "Pentecostal"
-    },
-    {
-      "title": "Rei Acabe - Ao Vivo",
-      "artist": "Raquel Pereira Ferreira de Sá / Gilene Cavalcanti Pereira Guimaraes / Thiago Pereira Ferreira",
-      "album": "Ministerio Ardendo em Fogo (Ao Vivo)",
-      "duration": "6:55",
-      "spotifyUrl": "https://open.spotify.com/track/0MTAfCZSu5aoyyLwAfopsx",
-      "uri": "spotify:track:0MTAfCZSu5aoyyLwAfopsx",
-      "playlist": "REPERTÓRIO PENTECOSTAL",
-      "playlistSlug": "pentecostal",
-      "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
-      "category": "Pentecostal"
-    },
-    {
-      "title": "Crente Menino - Ao Vivo",
-      "artist": "Ministério Ardendo em Fogo",
-      "album": "Ministerio Ardendo em Fogo (Ao Vivo)",
-      "duration": "4:36",
-      "spotifyUrl": "https://open.spotify.com/track/40fjbreLWe1bKXNmggmHZc",
-      "uri": "spotify:track:40fjbreLWe1bKXNmggmHZc",
       "playlist": "REPERTÓRIO PENTECOSTAL",
       "playlistSlug": "pentecostal",
       "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
@@ -2109,18 +2013,6 @@
       "duration": "3:36",
       "spotifyUrl": "https://open.spotify.com/track/542vJHvLEVTaUEtrKRLuJH",
       "uri": "spotify:track:542vJHvLEVTaUEtrKRLuJH",
-      "playlist": "REPERTÓRIO PENTECOSTAL",
-      "playlistSlug": "pentecostal",
-      "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",
-      "category": "Pentecostal"
-    },
-    {
-      "title": "Deus Vivo",
-      "artist": "Andrea Fontes",
-      "album": "Do Outro Lado",
-      "duration": "3:44",
-      "spotifyUrl": "https://open.spotify.com/track/43JevYD8VCc6GsdQAhoZOw",
-      "uri": "spotify:track:43JevYD8VCc6GsdQAhoZOw",
       "playlist": "REPERTÓRIO PENTECOSTAL",
       "playlistSlug": "pentecostal",
       "playlistUrl": "https://open.spotify.com/playlist/4RtlxGuSWxoOXC7xhdnTmn",

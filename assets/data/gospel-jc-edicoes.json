@@ -7,7 +7,7 @@
   "category": "gospel",
   "group": "Gospel (JC Edições)",
   "formValue": "Gospel - JC Edições",
-  "total": 63,
+  "total": 62,
   "tracks": [
     {
       "n": 1,
@@ -422,15 +422,6 @@
       "duration": "4:22",
       "spotifyUrl": "https://open.spotify.com/track/4rs1EyIyJTMLEJL4YXee3x",
       "uri": "spotify:track:4rs1EyIyJTMLEJL4YXee3x"
-    },
-    {
-      "n": 47,
-      "title": "Deus Vivo",
-      "artist": "Andrea Fontes",
-      "album": "Do Outro Lado",
-      "duration": "3:44",
-      "spotifyUrl": "https://open.spotify.com/track/43JevYD8VCc6GsdQAhoZOw",
-      "uri": "spotify:track:43JevYD8VCc6GsdQAhoZOw"
     },
     {
       "n": 48,

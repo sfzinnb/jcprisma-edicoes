@@ -2,7 +2,7 @@
   "name": "JCPrisma Edições - Repertórios",
   "generated_at": "2026-12-22T18:49:33",
   "total_playlists": 4,
-  "total_tracks": 210,
+  "total_tracks": 322,
   "tracks": [
     {
       "playlist_id": "gospel-prisma-music",
@@ -471,18 +471,6 @@
       "duration": "4:05",
       "spotifyUrl": "https://open.spotify.com/track/53GNiC8bXK3nPgG2n2VO65",
       "uri": "spotify:track:53GNiC8bXK3nPgG2n2VO65"
-    },
-    {
-      "playlist_id": "gospel-prisma-music",
-      "playlist_name": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
-      "playlist_display": "REPERTÓRIO GOSPEL - PRISMA MUSIC",
-      "n": 40,
-      "title": "Paulo e Silas",
-      "artist": "Marcos e Matteus",
-      "album": null,
-      "duration": "4:24",
-      "spotifyUrl": "https://open.spotify.com/track/4bfg7QJP9jMllG44c4UtYt",
-      "uri": "spotify:track:4bfg7QJP9jMllG44c4UtYt"
     },
     {
       "playlist_id": "gospel-prisma-music",
@@ -1088,18 +1076,6 @@
       "playlist_id": "6btuuL3uOz1pKhgUEikWim",
       "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
       "playlist_display": "Gospel - JC Edições",
-      "n": 4,
-      "title": "João Viu / Além do Rio Azul - Ao Vivo",
-      "artist": "Julia Vitória",
-      "album": "João Viu / Além do Rio Azul (Ao Vivo)",
-      "duration": "4:39",
-      "spotifyUrl": "https://open.spotify.com/track/2w6BUVGMztDT0vGdRFzhkD",
-      "uri": "spotify:track:2w6BUVGMztDT0vGdRFzhkD"
-    },
-    {
-      "playlist_id": "6btuuL3uOz1pKhgUEikWim",
-      "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlist_display": "Gospel - JC Edições",
       "n": 5,
       "title": "Minha Bênção",
       "artist": "Cassiane",
@@ -1604,18 +1580,6 @@
       "playlist_id": "6btuuL3uOz1pKhgUEikWim",
       "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
       "playlist_display": "Gospel - JC Edições",
-      "n": 47,
-      "title": "Deus Vivo",
-      "artist": "Andrea Fontes",
-      "album": "Do Outro Lado",
-      "duration": "3:44",
-      "spotifyUrl": "https://open.spotify.com/track/43JevYD8VCc6GsdQAhoZOw",
-      "uri": "spotify:track:43JevYD8VCc6GsdQAhoZOw"
-    },
-    {
-      "playlist_id": "6btuuL3uOz1pKhgUEikWim",
-      "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlist_display": "Gospel - JC Edições",
       "n": 48,
       "title": "Carvalhos de Justiça",
       "artist": "Josué Rodrigues",
@@ -1755,30 +1719,6 @@
       "duration": "3:47",
       "spotifyUrl": "https://open.spotify.com/track/5nBnET5J10APGY65kaB5qO",
       "uri": "spotify:track:5nBnET5J10APGY65kaB5qO"
-    },
-    {
-      "playlist_id": "6btuuL3uOz1pKhgUEikWim",
-      "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlist_display": "Gospel - JC Edições",
-      "n": 60,
-      "title": "Deus de Promessas - Ao Vivo",
-      "artist": "Davi Sacer, Simone Mendes",
-      "album": "Deus de Promessas (Ao Vivo)",
-      "duration": "5:39",
-      "spotifyUrl": "https://open.spotify.com/track/4HKLVCgmv0R8R7PbHgS6hP",
-      "uri": "spotify:track:4HKLVCgmv0R8R7PbHgS6hP"
-    },
-    {
-      "playlist_id": "6btuuL3uOz1pKhgUEikWim",
-      "playlist_name": "2) REPERTÓRIO GOSPEL - JC EDIÇÕES",
-      "playlist_display": "Gospel - JC Edições",
-      "n": 61,
-      "title": "Toque no Altar",
-      "artist": "Toque no Altar, Trazendo a Arca",
-      "album": "10 Anos (Edição Comemorativa)",
-      "duration": "4:23",
-      "spotifyUrl": "https://open.spotify.com/track/6SbH1V2ZWs8Oqe1erl3LYw",
-      "uri": "spotify:track:6SbH1V2ZWs8Oqe1erl3LYw"
     },
     {
       "playlist_id": "6btuuL3uOz1pKhgUEikWim",
@@ -2216,18 +2156,6 @@
       "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
       "playlist_name": "4) REPERTÓRIO - PENTECOSTAL",
       "playlist_display": "Pentecostal",
-      "n": 4,
-      "title": "Joquebede",
-      "artist": "Israel Santos",
-      "album": "Joquebede",
-      "duration": "3:32",
-      "spotifyUrl": "https://open.spotify.com/track/1AEobOOZMvGHJl96GMy3gj",
-      "uri": "spotify:track:1AEobOOZMvGHJl96GMy3gj"
-    },
-    {
-      "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
-      "playlist_name": "4) REPERTÓRIO - PENTECOSTAL",
-      "playlist_display": "Pentecostal",
       "n": 5,
       "title": "O Seu Marido",
       "artist": "Samuel Eleoterio",
@@ -2295,30 +2223,6 @@
       "duration": "6:18",
       "spotifyUrl": "https://open.spotify.com/track/1qPEHIJ7NKueEMks7fl69P",
       "uri": "spotify:track:1qPEHIJ7NKueEMks7fl69P"
-    },
-    {
-      "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
-      "playlist_name": "4) REPERTÓRIO - PENTECOSTAL",
-      "playlist_display": "Pentecostal",
-      "n": 11,
-      "title": "Rei Acabe - Ao Vivo",
-      "artist": "Ministério Ardendo em Fogo",
-      "album": "Ministerio Ardendo em Fogo (Ao Vivo)",
-      "duration": "6:55",
-      "spotifyUrl": "https://open.spotify.com/track/0MTAfCZSu5aoyyLwAfopsx",
-      "uri": "spotify:track:0MTAfCZSu5aoyyLwAfopsx"
-    },
-    {
-      "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
-      "playlist_name": "4) REPERTÓRIO - PENTECOSTAL",
-      "playlist_display": "Pentecostal",
-      "n": 12,
-      "title": "Crente Menino - Ao Vivo",
-      "artist": "Ministério Ardendo em Fogo",
-      "album": "Ministerio Ardendo em Fogo (Ao Vivo)",
-      "duration": "4:36",
-      "spotifyUrl": "https://open.spotify.com/track/40fjbreLWe1bKXNmggmHZc",
-      "uri": "spotify:track:40fjbreLWe1bKXNmggmHZc"
     },
     {
       "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
@@ -2487,18 +2391,6 @@
       "duration": "3:36",
       "spotifyUrl": "https://open.spotify.com/track/542vJHvLEVTaUEtrKRLuJH",
       "uri": "spotify:track:542vJHvLEVTaUEtrKRLuJH"
-    },
-    {
-      "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
-      "playlist_name": "4) REPERTÓRIO - PENTECOSTAL",
-      "playlist_display": "Pentecostal",
-      "n": 27,
-      "title": "Deus Vivo",
-      "artist": "Andrea Fontes",
-      "album": "Do Outro Lado",
-      "duration": "3:44",
-      "spotifyUrl": "https://open.spotify.com/track/43JevYD8VCc6GsdQAhoZOw",
-      "uri": "spotify:track:43JevYD8VCc6GsdQAhoZOw"
     },
     {
       "playlist_id": "4LWNtiW9J1SY5GlQawQdP7",
@@ -3977,5 +3869,5 @@
       "category": "Outras Obras"
     }
   ],
-  "total": 331
+  "total": 322
 }

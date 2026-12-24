@@ -7,7 +7,7 @@ Site estático (HTML + CSS + JavaScript puro) da editora musical **JCPrisma Edi�
 ```
 index.html              página completa, SEO, JSON-LD, playlists e modal
 assets/css/styles.css   identidade visual, layout responsivo e animações
-assets/js/main.js       menu mobile, reveal on scroll, modal e mensagem WhatsApp
+assets/js/main.js       menu mobile, reveal on scroll, modal e formulário de autorização
 assets/img/logo.svg     logotipo principal (emblema dourado em azul)
 assets/img/logo-mark.svg logotipo compacto para cabeçalho/rodapé
 assets/img/favicon.svg  favicon
@@ -32,7 +32,7 @@ python -m http.server 8765
   - Gospel — JC Edições
   - Secular — Prisma + JC Edições
   - Pentecostal
-- **Solicitar autorização**: botões em toda a página abrem um modal; o formulário monta uma mensagem pronta e abre o WhatsApp (`https://wa.me/552131916268`).
+- **Solicitar autorização (aba/formulário)**: o autor preenche e envia o formulário na página. O front-end valida os campos, envia por `fetch` (`POST` JSON) para o endpoint configurado em `data-email-endpoint` no `<form id="auth-form">` e mostra confirmação/erro. O endpoint encaminha os dados para o e-mail da empresa (destino configurado no serviço; referência em `data-email-to`). Sem credenciais no front-end. Se o endpoint não estiver configurado, o site não envia automaticamente e oferece copiar/abrir rascunho por e-mail.
 - Layout responsivo (desktop, tablet e celular), menu mobile, FAQ em accordion, botão flutuante do WhatsApp e animações de entrada.
 - Metadados Open Graph/Twitter Card e dados estruturados `Organization`.
 
