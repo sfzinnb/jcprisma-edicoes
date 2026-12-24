@@ -1,0 +1,293 @@
+{
+  "id": "secular-prisma-jc-edicoes",
+  "slug": "secular-prisma-jc-edicoes",
+  "name": "REPERTÓRIO SECULAR - PRISMA MUSIC/JC EDIÇÕES",
+  "spotifyUrl": "https://open.spotify.com/playlist/3IBpGjIrqf34eOsLX5nfR0",
+  "label": "Secular - Prisma + JC Edições",
+  "category": "secular",
+  "group": "Secular (Prisma + JC Edições)",
+  "formValue": "Secular - Prisma + JC Edições",
+  "total": 31,
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Eu Me Vi Tão Só - Versão Remasterizada",
+      "artist": "Roberto Carlos",
+      "album": "Roberto Carlos (1980 Remasterizado)",
+      "duration": "3:55",
+      "spotifyUrl": "https://open.spotify.com/track/6lDHMC9MGgK8q5iZnZzN1B",
+      "uri": "spotify:track:6lDHMC9MGgK8q5iZnZzN1B"
+    },
+    {
+      "n": 2,
+      "title": "Ex Ficante - Ao Vivo",
+      "artist": "Tá Te Querendo, Akatu",
+      "album": "Ex Ficante (Ao Vivo)",
+      "duration": "3:04",
+      "spotifyUrl": "https://open.spotify.com/track/4wkZYCrkCR2aKT1v2CTpkE",
+      "uri": "spotify:track:4wkZYCrkCR2aKT1v2CTpkE"
+    },
+    {
+      "n": 3,
+      "title": "Anjo Lindo",
+      "artist": "Taty pink",
+      "album": "Tocando Seu Coração",
+      "duration": "3:05",
+      "spotifyUrl": "https://open.spotify.com/track/5BkqzARsmkqJf4AuNJW0RK",
+      "uri": "spotify:track:5BkqzARsmkqJf4AuNJW0RK"
+    },
+    {
+      "n": 4,
+      "title": "Ela É Dona Dela",
+      "artist": "Sara Lachine",
+      "album": "Ela É Dona Dela",
+      "duration": "2:51",
+      "spotifyUrl": "https://open.spotify.com/track/2epSfQ01ZKyKraYPRtD5EK",
+      "uri": "spotify:track:2epSfQ01ZKyKraYPRtD5EK"
+    },
+    {
+      "n": 5,
+      "title": "Velocidade da Luz",
+      "artist": "Grupo Revelação",
+      "album": "Velocidade da Luz",
+      "duration": "3:45",
+      "spotifyUrl": "https://open.spotify.com/track/5SFVGZENDBg0YtcTNNhE2b",
+      "uri": "spotify:track:5SFVGZENDBg0YtcTNNhE2b"
+    },
+    {
+      "n": 6,
+      "title": "Desça Daí Seu Corno",
+      "artist": "Nenho",
+      "album": "Desça Daí Seu Corno",
+      "duration": "3:34",
+      "spotifyUrl": "https://open.spotify.com/track/0kGhAqLw9vme1jwupgkJgV",
+      "uri": "spotify:track:0kGhAqLw9vme1jwupgkJgV"
+    },
+    {
+      "n": 7,
+      "title": "Fumar um Narguile",
+      "artist": "Camila Mariotta",
+      "album": "Fumar um Narguile",
+      "duration": "2:17",
+      "spotifyUrl": "https://open.spotify.com/track/54rHgE7CX0rmJG8dVPybWw",
+      "uri": "spotify:track:54rHgE7CX0rmJG8dVPybWw"
+    },
+    {
+      "n": 8,
+      "title": "LADO BOM",
+      "artist": "Claudia Leitte",
+      "album": "REALVERSO: Lado B",
+      "duration": "3:01",
+      "spotifyUrl": "https://open.spotify.com/track/3XOyOR9nVMZEke910P6jZS",
+      "uri": "spotify:track:3XOyOR9nVMZEke910P6jZS"
+    },
+    {
+      "n": 9,
+      "title": "Deusa Da Paixão - Ao Vivo",
+      "artist": "Banda Calypso",
+      "album": "Ao Vivo no Olympia",
+      "duration": "2:00",
+      "spotifyUrl": "https://open.spotify.com/track/5ONuAAVKGlCDxo1NHvwLM3",
+      "uri": "spotify:track:5ONuAAVKGlCDxo1NHvwLM3"
+    },
+    {
+      "n": 10,
+      "title": "Fica Comigo",
+      "artist": "João Gomes",
+      "album": "Eu Tenho a Senha",
+      "duration": "3:36",
+      "spotifyUrl": "https://open.spotify.com/track/3EL0bxeWid0MgMTNottaUp",
+      "uri": "spotify:track:3EL0bxeWid0MgMTNottaUp"
+    },
+    {
+      "n": 11,
+      "title": "Amor Caliente - Live",
+      "artist": "Banda Sayonara",
+      "album": "Perfil Duplo",
+      "duration": "2:50",
+      "spotifyUrl": "https://open.spotify.com/track/0DGDq6uVtqGcOKrMQ5urRK",
+      "uri": "spotify:track:0DGDq6uVtqGcOKrMQ5urRK"
+    },
+    {
+      "n": 12,
+      "title": "5 Minutinhos",
+      "artist": "Guga Nandes, Chris MC",
+      "album": "5 Minutinhos",
+      "duration": "2:45",
+      "spotifyUrl": "https://open.spotify.com/track/0KU7E330RGCdLFCYMWvj8V",
+      "uri": "spotify:track:0KU7E330RGCdLFCYMWvj8V"
+    },
+    {
+      "n": 13,
+      "title": "Louca e Apaixonada",
+      "artist": "Banda Mega Pop Show",
+      "album": "Banda Mega Pop Show",
+      "duration": "3:27",
+      "spotifyUrl": "https://open.spotify.com/track/32OccYhgcgQJKMo2GEXNM3",
+      "uri": "spotify:track:32OccYhgcgQJKMo2GEXNM3"
+    },
+    {
+      "n": 14,
+      "title": "Acoxadinho Pop",
+      "artist": "Banda Mega Pop Show",
+      "album": "Banda Mega Pop Show",
+      "duration": "2:44",
+      "spotifyUrl": "https://open.spotify.com/track/5jox4NE8Xb9k3GUqJJO8LI",
+      "uri": "spotify:track:5jox4NE8Xb9k3GUqJJO8LI"
+    },
+    {
+      "n": 15,
+      "title": "Mulher Não Manda Em Homem",
+      "artist": "Vou pro Sereno",
+      "album": "Pagode da Hora 2 - Ep",
+      "duration": "3:35",
+      "spotifyUrl": "https://open.spotify.com/track/0yIEdpulrPBGw0YguKCY6W",
+      "uri": "spotify:track:0yIEdpulrPBGw0YguKCY6W"
+    },
+    {
+      "n": 16,
+      "title": "Áudio Acelerado - Ao Vivo",
+      "artist": "Tá Na Mente, Marvvila, Rony Lucio",
+      "album": "Áudio Acelerado (Ao Vivo)",
+      "duration": "3:55",
+      "spotifyUrl": "https://open.spotify.com/track/7EvM44lG2JPLWUYraI1r7M",
+      "uri": "spotify:track:7EvM44lG2JPLWUYraI1r7M"
+    },
+    {
+      "n": 17,
+      "title": "Desejos",
+      "artist": "Banda Sayonara",
+      "album": "Momentos e Lembranças",
+      "duration": "3:44",
+      "spotifyUrl": "https://open.spotify.com/track/3N3tut44rCW3UgfFATTyOy",
+      "uri": "spotify:track:3N3tut44rCW3UgfFATTyOy"
+    },
+    {
+      "n": 18,
+      "title": "Não Me Peça pra Ficar - Ao Vivo",
+      "artist": "Gamadinho, Yan",
+      "album": "Pagode de Amor, Vol. 1 (Ao Vivo)",
+      "duration": "3:04",
+      "spotifyUrl": "https://open.spotify.com/track/614yAN5djphoqppu3YOgQx",
+      "uri": "spotify:track:614yAN5djphoqppu3YOgQx"
+    },
+    {
+      "n": 19,
+      "title": "Voltinha - Ao Vivo",
+      "artist": "Israel & Rodolffo",
+      "album": "Memórias - Parte 1 (Ao Vivo)",
+      "duration": "2:01",
+      "spotifyUrl": "https://open.spotify.com/track/5c9JuDyALT33EQ3WUGspkm",
+      "uri": "spotify:track:5c9JuDyALT33EQ3WUGspkm"
+    },
+    {
+      "n": 20,
+      "title": "A Dança do Bebim",
+      "artist": "Sebastian dos Teclados",
+      "album": "A Dança da Bundinha",
+      "duration": "2:53",
+      "spotifyUrl": "https://open.spotify.com/track/3E6txCHTswsfIATXcuqtlb",
+      "uri": "spotify:track:3E6txCHTswsfIATXcuqtlb"
+    },
+    {
+      "n": 21,
+      "title": "Beija Bem",
+      "artist": "Guilherme Silva, Os Barões Da Pisadinha",
+      "album": "Beija Bem",
+      "duration": "2:58",
+      "spotifyUrl": "https://open.spotify.com/track/6H9Hi5fEQUpBbMD02L2BwJ",
+      "uri": "spotify:track:6H9Hi5fEQUpBbMD02L2BwJ"
+    },
+    {
+      "n": 22,
+      "title": "Só Sei Que Te Amo De Mais",
+      "artist": "LEVINHO DO ARROCHA",
+      "album": "Vem Com O Levinho",
+      "duration": "2:41",
+      "spotifyUrl": "https://open.spotify.com/track/7KSwZuXxEzxVo2QmfmtQL8",
+      "uri": "spotify:track:7KSwZuXxEzxVo2QmfmtQL8"
+    },
+    {
+      "n": 23,
+      "title": "Teu Amigo Cuidou",
+      "artist": "Banda Batidão do Melody",
+      "album": "Amor X Ilusão",
+      "duration": "3:25",
+      "spotifyUrl": "https://open.spotify.com/track/3Il6ecaV8AQbWc7w1TMoun",
+      "uri": "spotify:track:3Il6ecaV8AQbWc7w1TMoun"
+    },
+    {
+      "n": 24,
+      "title": "Gaguinho Corno - Ao Vivo",
+      "artist": "Banda Melão de Cana",
+      "album": "A Mais Gostosa Chegou, ao Vivo!",
+      "duration": "1:29",
+      "spotifyUrl": "https://open.spotify.com/track/7AaPTaTkH9gNZ47STnU8yM",
+      "uri": "spotify:track:7AaPTaTkH9gNZ47STnU8yM"
+    },
+    {
+      "n": 25,
+      "title": "Fim de Noite",
+      "artist": "Maíza lima",
+      "album": "Fim de Noite",
+      "duration": "3:46",
+      "spotifyUrl": "https://open.spotify.com/track/5VJjSqO8R4esu0gdbDRnyT",
+      "uri": "spotify:track:5VJjSqO8R4esu0gdbDRnyT"
+    },
+    {
+      "n": 26,
+      "title": "Melô do Piuí",
+      "artist": "Pedro Paula",
+      "album": "Paixão & Poema",
+      "duration": "3:53",
+      "spotifyUrl": "https://open.spotify.com/track/6iZhfL4X8Zb1b6ntL4Ph9w",
+      "uri": "spotify:track:6iZhfL4X8Zb1b6ntL4Ph9w"
+    },
+    {
+      "n": 27,
+      "title": "Sou Eu",
+      "artist": "Pagodão SA",
+      "album": "De Bar Em Bar Cajazeiras PB 2016 Ao Vivo",
+      "duration": "3:50",
+      "spotifyUrl": "https://open.spotify.com/track/6fkPqk1p4vSF9UDdzYGtDh",
+      "uri": "spotify:track:6fkPqk1p4vSF9UDdzYGtDh"
+    },
+    {
+      "n": 28,
+      "title": "Você Foi Meu Grande Amor",
+      "artist": "Asas Livres",
+      "album": "Asas Livres Ao Vivo Sobradinho - BA",
+      "duration": "3:32",
+      "spotifyUrl": "https://open.spotify.com/track/0WhP92YgQXjQXV1oWXldAx",
+      "uri": "spotify:track:0WhP92YgQXjQXV1oWXldAx"
+    },
+    {
+      "n": 29,
+      "title": "Malbec",
+      "artist": "Ruivinha de Marte",
+      "album": "Malbec",
+      "duration": "2:38",
+      "spotifyUrl": "https://open.spotify.com/track/6Mc3g8dCNFWK0cBsfL0NDq",
+      "uri": "spotify:track:6Mc3g8dCNFWK0cBsfL0NDq"
+    },
+    {
+      "n": 30,
+      "title": "Saudade",
+      "artist": "X Calypso",
+      "album": "X Calypso",
+      "duration": "3:42",
+      "spotifyUrl": "https://open.spotify.com/track/346NKFFaHGJwZzhGpERXYh",
+      "uri": "spotify:track:346NKFFaHGJwZzhGpERXYh"
+    },
+    {
+      "n": 31,
+      "title": "Um Ex Amor",
+      "artist": "Klessinha",
+      "album": "Seresta da Klessinha- Verão 2024 Especial Pagodes",
+      "duration": "2:58",
+      "spotifyUrl": "https://open.spotify.com/track/5XgoFTlb14wH0GrfQBEc4T",
+      "uri": "spotify:track:5XgoFTlb14wH0GrfQBEc4T"
+    }
+  ],
+  "source": "spotify-embed-nextdata"
+}
